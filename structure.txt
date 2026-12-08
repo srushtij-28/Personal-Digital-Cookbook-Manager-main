@@ -1,0 +1,26 @@
+Features
+Add, view, edit, and delete recipes.
+Store recipe name, category, cooking time, and servings.
+Maintain ingredient lists with quantities.
+Store step-by-step cooking instructions.
+Search recipes by name or ingredient.
+Filter recipes by category.
+Mark favorite recipes.
+Generate an ingredient shopping list.
+View recipe statistics.
+Save all records using JSON.
+
+1. Project Folder Structure:
+Digital_Cookbook_Manager/
+│
+├── main.py
+├── recipe_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── recipes.json
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
